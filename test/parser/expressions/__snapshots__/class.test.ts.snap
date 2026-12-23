@@ -1150,10 +1150,10 @@ exports[`Expressions - Class Expressions - Class class x { set
 
 exports[`Expressions - Class Expressions - Class class x { y(z, 
  /foo/){} } 1`] = `
-"SyntaxError [2:1-2:2]: Expected ')'
+"SyntaxError [2:1-2:2]: Unexpected token: '/'
   1 | class x { y(z, 
 > 2 |  /foo/){} }
-    |  ^ Expected ')'"
+    |  ^ Unexpected token: '/'"
 `;
 
 exports[`Expressions - Class Expressions - Class class x { y()

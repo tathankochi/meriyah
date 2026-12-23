@@ -19,9 +19,9 @@ exports[`Decorators Decorators (fail) class A { accessor @dec a} 1`] = `
 `;
 
 exports[`Decorators Decorators (fail) class A {  constructor(@foo x) {} } 1`] = `
-"SyntaxError [1:23-1:24]: Expected ')'
+"SyntaxError [1:23-1:24]: Unexpected token: '@'
 > 1 | class A {  constructor(@foo x) {} }
-    |                        ^ Expected ')'"
+    |                        ^ Unexpected token: '@'"
 `;
 
 exports[`Decorators Decorators (fail) @decorate 1`] = `
@@ -61,15 +61,15 @@ exports[`Decorators Decorators (fail) class A { @dec ;} 1`] = `
 `;
 
 exports[`Decorators Decorators (fail) var obj = { method(@foo x) {} }; 1`] = `
-"SyntaxError [1:19-1:20]: Expected ')'
+"SyntaxError [1:19-1:20]: Unexpected token: '@'
 > 1 | var obj = { method(@foo x) {} };
-    |                    ^ Expected ')'"
+    |                    ^ Unexpected token: '@'"
 `;
 
 exports[`Decorators Decorators (fail) class Foo { constructor(@foo x) {} } 1`] = `
-"SyntaxError [1:24-1:25]: Expected ')'
+"SyntaxError [1:24-1:25]: Unexpected token: '@'
 > 1 | class Foo { constructor(@foo x) {} }
-    |                         ^ Expected ')'"
+    |                         ^ Unexpected token: '@'"
 `;
 
 exports[`Decorators Decorators (fail) class Foo { @abc constructor(){} } 1`] = `

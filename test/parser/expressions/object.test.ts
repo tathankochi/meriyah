@@ -968,6 +968,13 @@ describe("Expressions - Object", () => {
   }
 
   fail("Expressions - Object (fail)", [
+    // An initializer without a parameter
+    "({ a(= 1) {} })",
+    "({ a(b, = 1) {} })",
+    "({ set a(= b) {} })",
+    "({ async *[a](= b) {} })",
+    "class a { b(= 1) {} }",
+    "class a { constructor(= 1) {} }",
     "({a: 1, b: [c].d} = e)",
     '({a() {}, "b": {}.c} = d)',
     "({a: 1, [b]: [c].d} = e)",

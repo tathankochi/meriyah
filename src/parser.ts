@@ -10125,6 +10125,11 @@ function parseMethodFormals(
           inGroup,
           1,
         );
+      } else {
+        parser.report(
+          Errors.UnexpectedToken,
+          KeywordDescTable[parser.getToken() & Token.Type],
+        );
       }
 
       isNonSimpleParameterList = 1;

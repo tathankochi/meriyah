@@ -325,9 +325,9 @@ exports[`ImportCall Import call (fail) ({import(foo)} = {"a": 1}); 1`] = `
 `;
 
 exports[`ImportCall Import call (fail) ({import(1)} = {"a": 1}); 1`] = `
-"SyntaxError [1:9-1:10]: Expected ')'
+"SyntaxError [1:9-1:10]: Unexpected token: 'number'
 > 1 | ({import(1)} = {"a": 1});
-    |          ^ Expected ')'"
+    |          ^ Unexpected token: 'number'"
 `;
 
 exports[`ImportCall Import call (fail) (import(foo)) => {} 1`] = `
